@@ -2,9 +2,9 @@
 
 A collection of independent Windows Desktop Gadgets for 8GadgetPack, with a consistent 130-pixel dashboard width and a shared set of 15 themes plus Random (new theme every ten minutes).
 
-<img src="docs/screenshot.png" alt="The six ABG gadgets in the Windows sidebar" width="151">
+<img src="docs/screenshot.png" alt="The six ABG gadgets in the Windows sidebar" width="149">
 
-Used daily by the maintainer on GadgetPack 39.0.0 with Windows 10. The Codex Meter in the screenshot is a personal build with its settings open. The published version adds an editable display name, which is CODEX by default.
+Used daily by the maintainer on GadgetPack 39.0.0 with Windows 10. The Codex Meter in the screenshot is a personal build with a custom name. The published version has an editable display name, which is CODEX by default.
 
 | Gadget | Version | Extra setup |
 | --- | --- | --- |
