@@ -6,6 +6,8 @@ A collection of independent Windows Desktop Gadgets for 8GadgetPack, with a cons
 
 Used daily by the maintainer on GadgetPack 39.0.0 with Windows 10. The Codex Meter in the screenshot is a personal build with a custom name. The published version has an editable display name, which is CODEX by default.
 
+**Codex Meter** tracks what remains of your 5-hour and weekly Codex limits, with a live countdown to each reset.
+
 | Gadget | Version | Extra setup |
 | --- | --- | --- |
 | [Codex Meter](Codex-Meter/) | 3.0 | Local Codex CLI ChatGPT login |
