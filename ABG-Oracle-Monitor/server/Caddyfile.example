@@ -1,0 +1,9 @@
+# Replace monitor.example.com with a hostname you own before deployment.
+monitor.example.com {
+    handle /metrics {
+        reverse_proxy 127.0.0.1:18731
+    }
+    handle {
+        respond 404
+    }
+}

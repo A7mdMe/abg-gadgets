@@ -1,0 +1,16 @@
+<!DOCTYPE html><html><head><meta http-equiv="X-UA-Compatible" content="IE=8"/><title>ABG Oracle Monitor</title><style>
+body{width:130px;height:123px;margin:0;overflow:hidden;font:10px Segoe UI,Arial;background:#141414;color:#eee}
+#wrap{padding:5px 8px}#head{font-size:10px;font-weight:bold;line-height:15px;height:15px;margin-bottom:3px}
+#head button{float:right;border:0;padding:0;margin-left:3px;width:13px;height:13px;background:transparent;cursor:pointer}
+#head button img{width:13px;height:13px;border:0}
+.metric{height:20px}.value{float:right;font-weight:bold}.track{clear:both;height:4px;background:#383838;margin-top:2px}.bar{height:4px;width:0}
+#status,#themeInfo{font-size:9px;line-height:11px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+#status{border-top:1px solid #383838;padding-top:2px}#prefs{display:none;font-size:10px}#prefs input{width:108px;font:10px Segoe UI,Arial;margin:2px 0 4px}#prefs label{display:block}#prefs select{width:100%;font:10px Segoe UI,Arial;margin:5px 0}#prefs button{font-size:10px;cursor:pointer;margin-right:5px}#prefNote{font-size:9px;line-height:11px;margin-top:3px}
+</style><script type="text/javascript" src="palette.js"></script><script type="text/javascript" src="transport.js"></script><script type="text/javascript" src="monitor.js"></script></head>
+<body onload="init()"><div id="wrap"><div id="head"><button title="Refresh" onclick="manualRefresh();return false;"><img id="refreshIcon" src="refresh-0.png" alt="Refresh"/></button><button title="Settings" onclick="showPrefs();return false;"><img id="settingsIcon" src="settings-0.png" alt="Settings"/></button>ABG ORACLE</div>
+<div id="data"><div class="metric">CPU<span class="value" id="cpu">--</span><div class="track" id="track0"><div class="bar" id="bar0"></div></div></div>
+<div class="metric">RAM<span class="value" id="ram">--</span><div class="track" id="track1"><div class="bar" id="bar1"></div></div></div>
+<div class="metric">DISK<span class="value" id="disk">--</span><div class="track" id="track2"><div class="bar" id="bar2"></div></div></div>
+<div id="status">Connecting...</div><div id="themeInfo"></div></div>
+<div id="prefs"><label for="url">HTTPS endpoint</label><input id="url" type="text" autocomplete="off"/><label for="token">Read-only token</label><input id="token" type="password" autocomplete="off"/><label for="theme">Theme</label><select id="theme"></select><button onclick="savePrefs();return false;">Save</button><button onclick="hidePrefs();return false;">Back</button><div id="prefNote">Random: every 10 min</div></div>
+</div></body></html>

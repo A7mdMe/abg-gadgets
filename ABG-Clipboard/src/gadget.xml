@@ -1,0 +1,2 @@
+<?xml version="1.0" encoding="utf-8"?>
+<gadget><name>ABG Clipboard</name><namespace>ABG.Clipboard</namespace><version>2.6.0.0</version><author name="ABG"/><description>Local clipboard manager for text, images, files and folders. Requires ABG Clipboard Engine.</description><icons><icon height="48" width="48" src="icon.png"/></icons><hosts><host name="sidebar"><base type="HTML" apiVersion="1.0.0" src="main.html"/><permissions>Full</permissions><platform minPlatformVersion="1.0"/></host></hosts></gadget>

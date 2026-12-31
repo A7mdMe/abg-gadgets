@@ -1,0 +1,25 @@
+# Personal credentials and runtime state; never commit
+.env
+.env.*
+*.env
+auth.json
+*.prefs.txt
+*.prefs.json
+*.preferences.txt
+*.https.json
+gadget.prefs
+history.bin
+options.json
+state.json
+thumb-*.png
+*.cmd.tmp
+command-*.cmd
+command-*.tmp
+*.log
+# Local helper builds
+*.exe
+*.pdb
+bin/
+obj/
+__pycache__/
+.DS_Store

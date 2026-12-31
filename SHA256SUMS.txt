@@ -1,0 +1,6 @@
+ae34a52d2f3ace854d5d0a6710035918f0d3ba8ed0e5e46bc4e22e83c27c1f01  ABG-Clipboard/ABG-Clipboard-2.6.gadget
+e1ddb8bbfaefe6b73dbe8f421c3b1ed6a74f65ce1efc22bd7e5282a6916cb8c4  ABG-Clock/ABG-Clock-1.0.gadget
+a8e8af05a60297568754c60b0c8c09969ff8baae7d34db5cafa5f6977bbac405  ABG-Oracle-Monitor/ABG-Oracle-Monitor-2.0.gadget
+4e83bf99429a3af9583766b3f090c57e5187b682d10d8e8be77e5763365abb0b  ABG-PC-Monitor/ABG-PC-Monitor-1.0.gadget
+35ce9d117f8e164f6d0939ca9b03afa5ad6bddd42d123910e2bbc2fe55e815de  ABG-Weather/ABG-Weather-1.1.gadget
+69c86c2b4ea0b4de0d114cb50a4d7dfbb3d8b1ca065cd4490aadbd49150ff0e2  Codex-Meter/Codex-Meter-3.0.gadget
